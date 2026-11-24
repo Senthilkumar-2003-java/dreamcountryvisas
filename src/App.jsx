@@ -117,6 +117,22 @@ function setCanonicalLink(href) {
   link.setAttribute('href', href);
 }
 
+function setHreflangLinks(cleanPath) {
+  const path = cleanPath === '/' ? '/' : cleanPath;
+  const inOrigin = 'https://dreamcountryvisas.in';
+  const comOrigin = 'https://dreamcountryvisas.com';
+
+  const hreflangs = document.querySelectorAll('link[rel="alternate"][hreflang]');
+  hreflangs.forEach((el) => {
+    const lang = el.getAttribute('hreflang');
+    if (lang === 'en-in') {
+      el.setAttribute('href', `${inOrigin}${path}`);
+    } else {
+      el.setAttribute('href', `${comOrigin}${path}`);
+    }
+  });
+}
+
 // Keeps the tab title, meta description/keywords and canonical link in sync
 // with the current route. Canonical always points at dreamcountryvisas.com —
 // even when the site is served from dreamcountryvisas.in — since both
@@ -148,7 +164,9 @@ function SEO() {
     setMetaTag('keywords', entry?.keywords || '');
 
     const origin = getCanonicalOrigin();
-    setCanonicalLink(`${origin}${pathname === '/' ? '/' : pathname.replace(/\/$/, '')}`);
+    const cleanPath = pathname === '/' ? '/' : pathname.replace(/\/$/, '');
+    setCanonicalLink(`${origin}${cleanPath}`);
+    setHreflangLinks(cleanPath);
   }, [pathname]);
 
   return null;

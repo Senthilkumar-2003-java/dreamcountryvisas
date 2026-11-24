@@ -102,6 +102,22 @@ try {
 
   const inHome=await request('/',undefined,{Host:'dreamcountryvisas.in'});check('in domain home canonical',()=>{assert.equal(inHome.status,200);assert(inHome.text.includes('<link rel="canonical" href="https://dreamcountryvisas.in/" />'));});
   const comHome=await request('/',undefined,{Host:'dreamcountryvisas.com'});check('com domain home canonical',()=>{assert.equal(comHome.status,200);assert(comHome.text.includes('<link rel="canonical" href="https://dreamcountryvisas.com/" />'));});
+
+  const inInner=await request('/services/company-setup',undefined,{Host:'dreamcountryvisas.in'});
+  check('in domain inner page self-canonical & reciprocal hreflang',()=>{
+    assert.equal(inInner.status,200);
+    assert(inInner.text.includes('<link rel="canonical" href="https://dreamcountryvisas.in/services/company-setup" />'));
+    assert(inInner.text.includes('<link rel="alternate" href="https://dreamcountryvisas.in/services/company-setup" hreflang="en-in" />'));
+    assert(inInner.text.includes('<link rel="alternate" href="https://dreamcountryvisas.com/services/company-setup" hreflang="en" />'));
+  });
+
+  const comInner=await request('/services/company-setup',undefined,{Host:'dreamcountryvisas.com'});
+  check('com domain inner page self-canonical & reciprocal hreflang',()=>{
+    assert.equal(comInner.status,200);
+    assert(comInner.text.includes('<link rel="canonical" href="https://dreamcountryvisas.com/services/company-setup" />'));
+    assert(comInner.text.includes('<link rel="alternate" href="https://dreamcountryvisas.in/services/company-setup" hreflang="en-in" />'));
+    assert(comInner.text.includes('<link rel="alternate" href="https://dreamcountryvisas.com/services/company-setup" hreflang="en" />'));
+  });
   const unknownApi=await request('/api/unknown');check('unknown API 404',()=>assert.equal(unknownApi.status,404));
   const metadata=(await import('../src/seoData.js')).default;
   for(const route of Object.keys(metadata).filter(route=>route!=='/residency/spain')) {

@@ -147,17 +147,25 @@ app.use((req, res, next) => {
 app.use(express.static(distPath, { index: false }));
 app.get(/^\/(?!api(?:\/|$)).*/, (req, res) => {
   if (isKnownPage(req.path)) {
-    if (isInDomain(req)) {
-      return fs.readFile(path.join(distPath, 'index.html'), 'utf8', (err, html) => {
-        if (err) return res.sendFile(path.join(distPath, 'index.html'));
-        const inHtml = html.replace(
-          '<link rel="canonical" href="https://dreamcountryvisas.com/" />',
-          '<link rel="canonical" href="https://dreamcountryvisas.in/" />'
-        );
-        res.type('html').send(inHtml);
-      });
-    }
-    return res.sendFile(path.join(distPath, 'index.html'));
+    const rawPath = req.path === '/' ? '/' : req.path.replace(/\/$/, '');
+    return fs.readFile(path.join(distPath, 'index.html'), 'utf8', (err, html) => {
+      if (err) return res.sendFile(path.join(distPath, 'index.html'));
+      let doc = html;
+      const targetDomain = isInDomain(req) ? 'https://dreamcountryvisas.in' : 'https://dreamcountryvisas.com';
+      doc = doc.replace(
+        '<link rel="canonical" href="https://dreamcountryvisas.com/" />',
+        `<link rel="canonical" href="${targetDomain}${rawPath === '/' ? '/' : rawPath}" />`
+      );
+      doc = doc.replace(
+        '<link rel="alternate" href="https://dreamcountryvisas.in/" hreflang="en-in" />',
+        `<link rel="alternate" href="https://dreamcountryvisas.in${rawPath === '/' ? '/' : rawPath}" hreflang="en-in" />`
+      );
+      doc = doc.replace(
+        /(<link rel="alternate" href="https:\/\/dreamcountryvisas\.com)\/(" hreflang="(?!en-in)[^"]*" \/>)/g,
+        `$1${rawPath === '/' ? '/' : rawPath}$2`
+      );
+      res.type('html').send(doc);
+    });
   }
   return res.redirect(302, '/');
 });
