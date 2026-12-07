@@ -222,7 +222,7 @@ h2.center {
   padding-left: 0;
 }
 
-.topbar-link + .topbar-link::before {
+.topbar-link+.topbar-link::before {
   content: '';
   position: absolute;
   left: 0;
@@ -365,15 +365,18 @@ html:lang(fr) body {
     right: -8px;
     min-width: 170px;
   }
+
   .navbar-topbar-inner {
     padding-top: 6px;
     padding-bottom: 6px;
     gap: 12px;
   }
+
   .topbar-link {
     font-size: 0.68rem;
     padding-left: 12px;
   }
+
   .topbar-callback {
     display: none;
   }
@@ -389,7 +392,7 @@ html:lang(fr) body {
   width: 100%;
 }
 
-.navbar > .container {
+.navbar>.container {
   width: 100%;
   max-width: 1680px;
   margin: 0 auto;
@@ -469,9 +472,9 @@ html:lang(fr) body {
   letter-spacing: -0.01em;
 }
 
-.nav-links > .nav-item > a:hover,
-.nav-links-right > .nav-item > a:hover,
-.nav-item:hover > a {
+.nav-links>.nav-item>a:hover,
+.nav-links-right>.nav-item>a:hover,
+.nav-item:hover>a {
   color: var(--navy);
   background: rgba(16, 30, 74, 0.05);
 }
@@ -545,20 +548,24 @@ html:lang(fr) body {
 }
 
 @media (max-width: 1440px) {
+
   .nav-links a,
   .nav-links-right a {
     font-size: 0.79rem;
     padding: 5px 8px;
     gap: 3px;
   }
+
   .nav-consult-btn {
     padding: 7px 13px;
     font-size: 0.76rem;
   }
+
   .nav-circle {
     width: 32px;
     height: 32px;
   }
+
   .nav-icons {
     gap: 8px;
     margin-left: auto;
@@ -566,31 +573,37 @@ html:lang(fr) body {
 }
 
 @media (max-width: 1240px) {
-  .navbar > .container {
+  .navbar>.container {
     padding-left: 16px;
     padding-right: 16px;
   }
+
   .nav-links a,
   .nav-links-right a {
     font-size: 0.74rem;
     padding: 4px 6px;
     gap: 2px;
   }
+
   .brand img {
     height: 52px;
   }
+
   .nav-links,
   .nav-right {
     flex: 0 0 calc(50% - 70px);
     max-width: calc(50% - 70px);
   }
+
   .nav-icons {
     gap: 6px;
   }
+
   .nav-consult-btn {
     padding: 6px 10px;
     font-size: 0.72rem;
   }
+
   .nav-circle {
     width: 29px;
     height: 29px;
@@ -598,31 +611,37 @@ html:lang(fr) body {
 }
 
 @media (max-width: 1200px) {
-  .navbar > .container {
+  .navbar>.container {
     padding-left: 14px;
     padding-right: 14px;
   }
+
   .nav-links a,
   .nav-links-right a {
     font-size: 0.73rem;
     padding: 4px 5px;
     gap: 2px;
   }
+
   .brand img {
     height: 50px;
   }
+
   .nav-links,
   .nav-right {
     flex: 0 0 calc(50% - 65px);
     max-width: calc(50% - 65px);
   }
+
   .nav-icons {
     gap: 5px;
   }
+
   .nav-consult-btn {
     padding: 6px 9px;
     font-size: 0.71rem;
   }
+
   .nav-circle {
     width: 28px;
     height: 28px;
@@ -1062,6 +1081,7 @@ html:lang(fr) body {
     transform: translateX(-50%) scale(0.95);
     opacity: 0.7;
   }
+
   100% {
     transform: translateX(-50%) scale(1.15);
     opacity: 1;
@@ -1106,6 +1126,7 @@ html:lang(fr) body {
   0% {
     transform: translateY(0);
   }
+
   100% {
     transform: translateY(-12px);
   }
@@ -1199,10 +1220,14 @@ html:lang(fr) body {
 }
 
 @keyframes heroShineSweep {
-  0%, 40% {
+
+  0%,
+  40% {
     left: -100%;
   }
-  70%, 100% {
+
+  70%,
+  100% {
     left: 200%;
   }
 }
@@ -1217,10 +1242,13 @@ html:lang(fr) body {
 }
 
 @keyframes badgeDotPulse {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: scale(0.9);
     opacity: 0.8;
   }
+
   50% {
     transform: scale(1.3);
     opacity: 1;
@@ -1411,6 +1439,7 @@ html:lang(fr) body {
     opacity: 0;
     transform: translateY(28px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -2123,20 +2152,27 @@ html:lang(fr) body {
 }
 
 @keyframes globe-glow {
-  0%   {
+  0% {
     filter: drop-shadow(0 18px 40px rgba(27, 42, 107, 0.22)) drop-shadow(0 0 24px rgba(59, 130, 246, 0.24));
   }
-  50%  {
+
+  50% {
     filter: drop-shadow(0 22px 50px rgba(27, 42, 107, 0.32)) drop-shadow(0 0 44px rgba(59, 130, 246, 0.5));
   }
+
   100% {
-    filter: drop-shadow(0 28px 60px rgba(27, 42, 107, 0.4))  drop-shadow(0 0 60px rgba(59, 130, 246, 0.65));
+    filter: drop-shadow(0 28px 60px rgba(27, 42, 107, 0.4)) drop-shadow(0 0 60px rgba(59, 130, 246, 0.65));
   }
 }
 
 @keyframes globe-float {
-  0%   { transform: translateY(5px); }
-  100% { transform: translateY(-8px); }
+  0% {
+    transform: translateY(5px);
+  }
+
+  100% {
+    transform: translateY(-8px);
+  }
 }
 
 @keyframes globe-pulse {
@@ -2144,6 +2180,7 @@ html:lang(fr) body {
     transform: scale(0.88);
     opacity: 0.6;
   }
+
   100% {
     transform: scale(1.18);
     opacity: 1;
@@ -2317,21 +2354,26 @@ html:lang(fr) body {
     gap: 24px;
     padding: 32px 24px;
   }
+
   .properties-intro-desc {
     max-width: 100%;
   }
+
   .about-box {
     grid-template-columns: 1fr;
     gap: 28px;
     padding: 32px 24px;
   }
+
   .stats-grid {
     grid-template-columns: repeat(2, 1fr);
   }
+
   .about-globe {
     max-width: 180px;
     margin: 0 auto;
   }
+
   .testi-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -2342,14 +2384,17 @@ html:lang(fr) body {
     grid-template-columns: 1fr;
     gap: 16px;
   }
+
   .stats-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 10px;
   }
+
   .testi-grid {
     grid-template-columns: 1fr;
     gap: 16px;
   }
+
   .properties-box,
   .about-box {
     padding: 24px 18px;
@@ -2797,12 +2842,29 @@ html:lang(fr) body {
   display: contents;
 }
 
-.footer-brand { order: 1; }
-.footer-col-citizenship { order: 2; }
-.footer-col-residency { order: 3; }
-.footer-col-realestate { order: 4; }
-.footer-col-pr { order: 5; }
-.footer-contact-col { order: 6; }
+.footer-brand {
+  order: 1;
+}
+
+.footer-col-citizenship {
+  order: 2;
+}
+
+.footer-col-residency {
+  order: 3;
+}
+
+.footer-col-realestate {
+  order: 4;
+}
+
+.footer-col-pr {
+  order: 5;
+}
+
+.footer-contact-col {
+  order: 6;
+}
 
 .footer-brand {
   display: flex;
@@ -5593,6 +5655,39 @@ html:lang(fr) body {
   letter-spacing: 0.02em;
 }
 
+.footer-navy .footer-brand {
+  position: relative;
+}
+
+.footer-navy .footer-brand .mara-badge {
+  position: absolute;
+  top: calc(100% - 10px);
+  left: 0;
+  width: 240px;
+  align-items: center;
+  margin-top: 0;
+}
+
+.footer-navy .footer-brand .mara-badge img {
+  filter: none;
+  width: 155px;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 0;
+}
+
+.footer-navy .footer-brand .mara-badge span {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+@media (max-width: 900px) {
+  .footer-navy .footer-brand .mara-badge {
+    position: static;
+    width: auto;
+    margin-top: 20px;
+  }
+}
+
 /* =====================================================
    Footer — navy theme redesign
    ===================================================== */
@@ -5913,7 +6008,7 @@ html:lang(fr) body {
   content: '';
   position: absolute;
   inset: 0;
-  background-image: 
+  background-image:
     radial-gradient(circle at 20% 30%, rgba(212, 175, 55, 0.14) 0%, transparent 50%),
     radial-gradient(circle at 80% 70%, rgba(30, 58, 138, 0.3) 0%, transparent 60%);
   pointer-events: none;
@@ -6364,25 +6459,30 @@ html:lang(fr) body {
 }
 
 @media (max-width: 1024px) {
+
   .ov-grid.two-cols,
   .ov-grid.three-cols {
     grid-template-columns: repeat(2, 1fr);
   }
+
   .ov-why-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
 @media (max-width: 768px) {
+
   .ov-grid,
   .ov-grid.two-cols,
   .ov-grid.three-cols,
   .cz-grid {
     grid-template-columns: 1fr;
   }
+
   .ov-why-grid {
     grid-template-columns: 1fr;
   }
+
   .ov-cta-banner {
     padding: 28px 20px;
   }
@@ -8494,6 +8594,7 @@ html:lang(fr) body {
     opacity: 0;
     transform: translateY(-6px) scale(0.98);
   }
+
   to {
     opacity: 1;
     transform: translateY(0) scale(1);
@@ -8554,9 +8655,11 @@ html:lang(fr) body {
 .custom-select-options-list::-webkit-scrollbar {
   width: 6px;
 }
+
 .custom-select-options-list::-webkit-scrollbar-track {
   background: transparent;
 }
+
 .custom-select-options-list::-webkit-scrollbar-thumb {
   background-color: #cbd5e1;
   border-radius: 6px;
@@ -8761,13 +8864,14 @@ html:lang(fr) body {
   margin-bottom: 0 !important;
 }
 
-.form-row-3 > div,
-.form-row-3 > .form-group {
+.form-row-3>div,
+.form-row-3>.form-group {
   width: 100% !important;
   min-width: 0 !important;
 }
 
 @media (max-width: 600px) {
+
   /* Salutation/First/Last squeezed into 100px + two slim columns
      truncates the "First name" / "Last name" placeholders on phones
      — stack them so each field gets full width. Covers both the
@@ -8787,8 +8891,8 @@ html:lang(fr) body {
   margin-bottom: 0 !important;
 }
 
-.form-row-2 > div,
-.form-row-2 > .form-group {
+.form-row-2>div,
+.form-row-2>.form-group {
   width: 100% !important;
   min-width: 0 !important;
 }
@@ -8861,6 +8965,7 @@ html:lang(fr) body {
 .modal-box::-webkit-scrollbar {
   width: 6px;
 }
+
 .modal-box::-webkit-scrollbar-thumb {
   background: rgba(10, 16, 50, 0.2);
   border-radius: 10px;
@@ -8892,6 +8997,7 @@ html:lang(fr) body {
 }
 
 @media (max-width: 768px) {
+
   /* Salutation/First/Last name each get their own full-width row —
      the old 65px/1fr/1fr split truncated "Select" and the name
      placeholders, matching the fix already applied on /contact. */
@@ -8900,11 +9006,13 @@ html:lang(fr) body {
     grid-template-columns: 1fr !important;
     gap: 8px !important;
   }
+
   .modal-box .form-row-2 {
     display: grid !important;
     grid-template-columns: 1fr 1fr !important;
     gap: 8px !important;
   }
+
   /* Phone Number needs full width for its country-code select + digits */
   .modal-box .form-row-2:has(.phone-input-group) {
     grid-template-columns: 1fr !important;
@@ -8923,12 +9031,15 @@ html:lang(fr) body {
     max-width: 480px !important;
     max-height: 88vh !important;
     overflow-y: auto !important;
-    scrollbar-width: none !important; /* Hide scrollbar Firefox */
-    -ms-overflow-style: none !important; /* Hide scrollbar IE/Edge */
+    scrollbar-width: none !important;
+    /* Hide scrollbar Firefox */
+    -ms-overflow-style: none !important;
+    /* Hide scrollbar IE/Edge */
     border-radius: 16px !important;
     margin: auto !important;
     box-shadow: 0 20px 60px rgba(10, 16, 50, 0.4) !important;
   }
+
   .modal-box::-webkit-scrollbar {
     display: none !important;
     width: 0 !important;
@@ -8939,82 +9050,100 @@ html:lang(fr) body {
   .thankyou-overlay {
     padding: 12px 10px !important;
   }
+
   .thankyou-card {
     padding: 20px 18px 16px !important;
     width: 90% !important;
     max-width: 400px !important;
     max-height: 75vh !important;
-    overflow: hidden !important; /* NO scroll */
+    overflow: hidden !important;
+    /* NO scroll */
     scrollbar-width: none !important;
     border-radius: 18px !important;
     margin: auto !important;
   }
+
   .thankyou-card::-webkit-scrollbar {
     display: none !important;
     width: 0 !important;
     height: 0 !important;
   }
+
   .thankyou-icon-wrap {
     width: 48px !important;
     height: 48px !important;
     margin: 0 auto 6px !important;
   }
+
   .thankyou-icon {
     width: 44px !important;
     height: 44px !important;
   }
+
   .thankyou-icon svg {
     width: 22px !important;
     height: 22px !important;
   }
+
   .thankyou-badge {
     font-size: 0.62rem !important;
     padding: 2px 10px !important;
     margin-bottom: 6px !important;
   }
+
   .thankyou-title {
     font-size: 1.25rem !important;
     margin-bottom: 4px !important;
     line-height: 1.2 !important;
   }
+
   .thankyou-desc {
     font-size: 0.76rem !important;
     line-height: 1.35 !important;
     margin-bottom: 10px !important;
   }
+
   .thankyou-summary {
     padding: 10px 12px !important;
     margin-bottom: 12px !important;
     gap: 8px !important;
     border-radius: 10px !important;
   }
+
   .thankyou-summary-item {
     gap: 8px !important;
   }
+
   .thankyou-summary-icon {
     width: 24px !important;
     height: 24px !important;
     border-radius: 6px !important;
   }
+
   .thankyou-summary-icon svg {
     width: 13px !important;
     height: 13px !important;
   }
+
   .thankyou-summary-label {
     font-size: 0.65rem !important;
     margin-bottom: 0 !important;
   }
+
   .thankyou-summary-item strong {
     font-size: 0.78rem !important;
   }
+
   .thankyou-actions {
     gap: 6px !important;
   }
+
   .thankyou-done-btn {
     padding: 8px 12px !important;
     font-size: 0.84rem !important;
     border-radius: 8px !important;
   }
+
   .thankyou-whatsapp-btn {
     padding: 8px 12px !important;
     font-size: 0.78rem !important;
@@ -9027,11 +9156,13 @@ html:lang(fr) body {
     margin-bottom: 2px !important;
     padding-bottom: 4px !important;
   }
+
   .modal-sub {
     font-size: 0.7rem !important;
     margin-bottom: 6px !important;
     line-height: 1.25 !important;
   }
+
   .modal-close {
     top: 10px !important;
     right: 12px !important;
@@ -9039,14 +9170,17 @@ html:lang(fr) body {
     height: 26px !important;
     font-size: 1rem !important;
   }
+
   .modal-box .form-group {
     margin-bottom: 5px !important;
   }
+
   .modal-box .field-label {
     font-size: 0.74rem !important;
     margin-bottom: 3px !important;
     font-weight: 600 !important;
   }
+
   .modal-box .custom-select-trigger,
   .modal-box input:not([type="checkbox"]),
   .modal-box .phone-number-input {
@@ -9055,20 +9189,24 @@ html:lang(fr) body {
     padding: 0 10px !important;
     border-radius: 7px !important;
   }
+
   .modal-box .custom-select-phone-wrap {
     flex: 0 0 84px !important;
     width: 84px !important;
     min-width: 84px !important;
   }
+
   .modal-box .custom-select-phone-wrap .custom-select-trigger {
     height: 38px !important;
     padding: 0 6px !important;
   }
+
   .modal-box .contact-checkbox {
     margin: 4px 0 6px !important;
     font-size: 0.68rem !important;
     line-height: 1.25 !important;
   }
+
   .modal-box button[type="submit"] {
     height: 42px !important;
     font-size: 0.88rem !important;
@@ -9076,6 +9214,7 @@ html:lang(fr) body {
     border-radius: 8px !important;
     padding: 0 !important;
   }
+
   .modal-box .field-error-msg {
     font-size: 0.62rem !important;
     margin-top: 1px !important;
@@ -9300,6 +9439,7 @@ html:lang(fr) body {
   from {
     opacity: 0;
   }
+
   to {
     opacity: 1;
   }
@@ -9310,6 +9450,7 @@ html:lang(fr) body {
     opacity: 0;
     transform: scale(0.92) translateY(12px);
   }
+
   to {
     opacity: 1;
     transform: scale(1) translateY(0);
@@ -9320,9 +9461,11 @@ html:lang(fr) body {
   0% {
     transform: scale(0.6);
   }
+
   60% {
     transform: scale(1.12);
   }
+
   100% {
     transform: scale(1);
   }
@@ -9333,10 +9476,12 @@ html:lang(fr) body {
     transform: scale(0.9);
     opacity: 0.8;
   }
+
   70% {
     transform: scale(1.35);
     opacity: 0;
   }
+
   100% {
     transform: scale(1.35);
     opacity: 0;
@@ -9384,6 +9529,7 @@ html:lang(fr) body {
     opacity: 0;
     transform: translateY(-3px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -9518,7 +9664,7 @@ html:lang(fr) body {
   max-width: 420px;
 }
 
-.login-brand-panel > p {
+.login-brand-panel>p {
   color: rgba(255, 255, 255, 0.75);
   font-size: 0.95rem;
   max-width: 400px;
@@ -9678,12 +9824,15 @@ html:lang(fr) body {
   .login-page {
     grid-template-columns: minmax(0, 1fr);
   }
+
   .login-brand-panel {
     padding: 40px 28px;
   }
+
   .login-brand-points {
     display: none;
   }
+
   .login-form-panel {
     min-height: 60vh;
     padding: 36px 20px 50px;
@@ -9981,6 +10130,7 @@ html:lang(fr) body {
   opacity: 0.45;
   cursor: not-allowed;
 }
+
 .admin-export-btn:disabled:hover {
   background: #fff;
   color: var(--navy);
@@ -10044,11 +10194,30 @@ html:lang(fr) body {
   white-space: nowrap;
 }
 
-.admin-cat-badge.cat-citizenship { background: rgba(27, 42, 107, 0.1); color: var(--navy); }
-.admin-cat-badge.cat-residency { background: rgba(14, 116, 144, 0.12); color: #0e7490; }
-.admin-cat-badge.cat-realestate { background: rgba(245, 179, 1, 0.16); color: #92600a; }
-.admin-cat-badge.cat-pr { background: rgba(124, 58, 237, 0.12); color: #7c3aed; }
-.admin-cat-badge.cat-other { background: rgba(100, 116, 139, 0.12); color: #475569; }
+.admin-cat-badge.cat-citizenship {
+  background: rgba(27, 42, 107, 0.1);
+  color: var(--navy);
+}
+
+.admin-cat-badge.cat-residency {
+  background: rgba(14, 116, 144, 0.12);
+  color: #0e7490;
+}
+
+.admin-cat-badge.cat-realestate {
+  background: rgba(245, 179, 1, 0.16);
+  color: #92600a;
+}
+
+.admin-cat-badge.cat-pr {
+  background: rgba(124, 58, 237, 0.12);
+  color: #7c3aed;
+}
+
+.admin-cat-badge.cat-other {
+  background: rgba(100, 116, 139, 0.12);
+  color: #475569;
+}
 
 .admin-source-badge {
   display: inline-block;
@@ -10059,8 +10228,15 @@ html:lang(fr) body {
   white-space: nowrap;
 }
 
-.admin-source-badge.src-chatbot { background: rgba(245, 179, 1, 0.16); color: #92600a; }
-.admin-source-badge.src-website { background: rgba(27, 42, 107, 0.08); color: var(--navy); }
+.admin-source-badge.src-chatbot {
+  background: rgba(245, 179, 1, 0.16);
+  color: #92600a;
+}
+
+.admin-source-badge.src-website {
+  background: rgba(27, 42, 107, 0.08);
+  color: var(--navy);
+}
 
 .admin-domain-badge {
   display: inline-block;
@@ -10071,9 +10247,20 @@ html:lang(fr) body {
   white-space: nowrap;
 }
 
-.admin-domain-badge.dom-com { background: rgba(37, 99, 235, 0.12); color: #1d4ed8; }
-.admin-domain-badge.dom-in { background: rgba(234, 88, 12, 0.13); color: #c2410c; }
-.admin-domain-badge.dom-other { background: rgba(107, 112, 128, 0.12); color: var(--muted); }
+.admin-domain-badge.dom-com {
+  background: rgba(37, 99, 235, 0.12);
+  color: #1d4ed8;
+}
+
+.admin-domain-badge.dom-in {
+  background: rgba(234, 88, 12, 0.13);
+  color: #c2410c;
+}
+
+.admin-domain-badge.dom-other {
+  background: rgba(107, 112, 128, 0.12);
+  color: var(--muted);
+}
 
 .admin-table tr:last-child td {
   border-bottom: none;
@@ -10095,9 +10282,11 @@ html:lang(fr) body {
   .admin-stats-row {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
   .admin-header-title {
     flex-direction: column;
   }
+
   .admin-card {
     padding: 16px;
   }
@@ -10337,10 +10526,12 @@ button[type="submit"]:disabled {
     right: 14px;
     bottom: 14px;
   }
+
   .chatbot-fab {
     width: 80px;
     height: 80px;
   }
+
   .chatbot-panel {
     width: calc(100vw - 28px);
     height: min(70vh, calc(100vh - 110px));

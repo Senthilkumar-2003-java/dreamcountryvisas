@@ -202,11 +202,6 @@ export default function Contact() {
             <a href="#" aria-label="Instagram"><Icon name="instagram" size={15} /></a>
             <a href="#" aria-label="YouTube"><Icon name="youtube" size={15} /></a>
           </div>
-
-          <div className="mara-badge">
-            <img src="/landing-img/MARA.webp" alt="MARA Registered" />
-            <span>MARN 0100178</span>
-          </div>
         </div>
 
         <form className="contact-form contact-form-wide" onSubmit={handleSubmit} noValidate>

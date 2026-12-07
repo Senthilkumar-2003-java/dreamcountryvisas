@@ -28,6 +28,10 @@ export default function Footer() {
             <a href="#" aria-label="Facebook"><Icon name="facebook" size={15} /></a>
             <a href="#" aria-label="Instagram"><Icon name="instagram" size={15} /></a>
           </div>
+          <div className="mara-badge">
+            <img src="/landing-img/MARA.png" alt="MARA Registered" />
+            <span>MARN 0100178</span>
+          </div>
         </div>
 
         <div className="footer-links-group">

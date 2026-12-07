@@ -334,7 +334,8 @@ export default function PRPage() {
           <div className="side-card">
             <h4>Why Dream Country Visas?</h4>
             <ul className="side-list">
-              <li>35+ years of experience</li>
+              <li>8+ years of experience</li>
+              <li>Our Experts have 25+ years of experience</li>
               <li>9,000+ happy clients worldwide</li>
               <li>Expert PR & immigration guidance</li>
               <li>100% confidential process</li>
