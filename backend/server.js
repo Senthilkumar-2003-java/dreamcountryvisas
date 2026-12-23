@@ -144,6 +144,7 @@ app.use((req, res, next) => {
   if (req.path !== normalized) return res.redirect(308, normalized + req.originalUrl.slice(req.path.length));
   return next();
 });
+app.use('/static-files', express.static(path.join(distPath, 'static-files'), { maxAge: '1y', immutable: true }));
 app.use(express.static(distPath, { index: false }));
 app.get(/^\/(?!api(?:\/|$)).*/, (req, res) => {
   if (isKnownPage(req.path)) {

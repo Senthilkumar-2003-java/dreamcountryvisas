@@ -19,34 +19,34 @@ const SEO_DATA = {
     "urlIn": "https://dreamcountryvisas.in/citizenship/argentina"
 },
   '/': {
-    title: 'Global Immigration Consultants | Dream Country Visas',
+    title: 'Global Immigration & Visa Services | Dream Country Visas',
     description:
       'Explore global immigration, residency, citizenship and investment visa options with Dream Country Visas. Get expert guidance for your journey abroad.',
-    keywords: 'Global Immigration Consultants, Immigration Consultants, Global Immigration Services',
+    keywords: 'Global Immigration Services, Immigration Services, Global Visa Services',
   },
   '/about': {
-    title: 'Immigration Consultants | About Dream Country Visas',
+    title: 'About Dream Country Visas | Global Migration Services',
     description:
-      'Learn about Dream Country Visas, our experienced immigration consultants, transparent approach and commitment to helping clients achieve global mobility goals.',
-    keywords: 'Immigration Consultants, Immigration Consultancy, Trusted Immigration Consultants',
+      'Learn about Dream Country Visas, our experienced team, transparent approach and commitment to helping clients achieve their global mobility goals.',
+    keywords: 'About Dream Country Visas, Immigration Services, Trusted Migration Services',
   },
   '/contact': {
-    title: 'Contact Immigration Consultants | Dream Country Visas',
+    title: 'Contact Us | Dream Country Visas',
     description:
-      'Contact Dream Country Visas for guidance on immigration, residency, citizenship, investor visas and global mobility programs. Book a consultation today.',
-    keywords: 'Immigration Consultants, Immigration Consultation, Immigration Consultancy',
+      'Contact Dream Country Visas for guidance on immigration, residency, citizenship, investor visas and global mobility programs. Connect with our team today.',
+    keywords: 'Immigration Support, Visa Assistance, Immigration Consultation',
   },
   '/licenses': {
-    title: 'Immigration Consultant Licenses & Credentials | Dream Country Visas',
+    title: 'Immigration Licenses & Credentials | Dream Country Visas',
     description:
       "View Dream Country Visas' professional registrations, licenses and credentials supporting our immigration and global mobility advisory services.",
-    keywords: 'Immigration Consultant License, Immigration Consultant Credentials, Immigration Registration',
+    keywords: 'Immigration Licenses, Immigration Credentials, Migration Registration',
   },
   '/license': {
-    title: 'Immigration Consultant Licenses & Credentials | Dream Country Visas',
+    title: 'Immigration Licenses & Credentials | Dream Country Visas',
     description:
       "View Dream Country Visas' professional registrations, licenses and credentials supporting our immigration and global mobility advisory services.",
-    keywords: 'Immigration Consultant License, Immigration Consultant Credentials, Immigration Registration',
+    keywords: 'Immigration Licenses, Immigration Credentials, Migration Registration',
   },
   '/citizenship': {
     title: 'Citizenship by Investment Programs | Dream Country Visas',
@@ -203,16 +203,16 @@ const SEO_DATA = {
     keywords: 'Work Visa, Work Permit, Employment Visa',
   },
   '/services/business-visas': {
-    title: 'Business Visa Consultants | Dream Country Visas',
+    title: 'Business Visa Services | Dream Country Visas',
     description:
       'Explore business visa options for entrepreneurs, executives and business travellers, including eligibility, documentation and application guidance.',
-    keywords: 'Business Visa, Business Immigration, Business Travel Visa',
+    keywords: 'Business Visa Services, Business Immigration, Business Migration',
   },
   '/services/study-visas': {
-    title: 'Study Visa Consultants | Dream Country Visas',
+    title: 'Study Visa Services | Dream Country Visas',
     description:
       'Explore study visa options for international students, including eligibility, documentation, applications and guidance for studying abroad.',
-    keywords: 'Study Visa Consultants, Student Visa, Study Abroad Visa',
+    keywords: 'Study Visa Services, Student Visa, Study Abroad Visa',
   },
   '/services/investor-visas': {
     title: 'Investor Visa & Investment Immigration Services',
@@ -221,10 +221,10 @@ const SEO_DATA = {
     keywords: 'Investor Visa, Investment Immigration, Investment Visa',
   },
   '/services/family-spouse-visas': {
-    title: 'Family & Spouse Visa Consultants | Dream Country Visas',
+    title: 'Family & Spouse Visa Services | Dream Country Visas',
     description:
       'Get guidance on family and spouse visa applications, eligibility, documentation and requirements for joining family members abroad.',
-    keywords: 'Family Visa, Spouse Visa, Partner Visa',
+    keywords: 'Family Visa Services, Spouse Visa, Partner Visa',
   },
   '/services/company-setup': {
     title: 'Company Setup Abroad | Business Immigration Services',
@@ -233,10 +233,10 @@ const SEO_DATA = {
     keywords: 'Company Setup Abroad, Business Setup Abroad, Business Immigration',
   },
   '/services/digital-nomad-visas': {
-    title: 'Digital Nomad Visa Consultants | Dream Country Visas',
+    title: 'Digital Nomad Visa Services | Dream Country Visas',
     description:
       'Explore digital nomad visa options, eligibility, income requirements and application guidance for professionals working remotely abroad.',
-    keywords: 'Digital Nomad Visa, Remote Work Visa, Digital Nomad Immigration',
+    keywords: 'Digital Nomad Visa, Remote Work Visa, Digital Nomad Visa Services',
   },
   '/policies/privacy-policy': {
     title: 'Privacy Policy | Dream Country Visas',
@@ -247,14 +247,14 @@ const SEO_DATA = {
   '/policies/terms-of-service': {
     title: 'Terms of Service | Dream Country Visas',
     description:
-      'Review the terms and conditions governing use of the Dream Country Visas website, services, consultations and related information.',
-    keywords: 'Dream Country Visas Terms of Service, Terms and Conditions, Immigration Consultancy Terms',
+      'Review the terms and conditions governing the use of the Dream Country Visas website, services and related information.',
+    keywords: 'Dream Country Visas Terms, Terms and Conditions, Website Terms',
   },
   '/policies/refund-policy': {
     title: 'Refund Policy | Dream Country Visas',
     description:
       'Review the Dream Country Visas refund policy, including applicable terms, eligibility, service conditions and refund procedures.',
-    keywords: 'Dream Country Visas Refund Policy, Refund Terms, Consultation Refund Policy',
+    keywords: 'Dream Country Visas Refund Policy, Refund Terms, Service Refund Policy',
   },
 };
 
